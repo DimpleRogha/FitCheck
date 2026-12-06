@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+.venv/
+oot_venv/
+
+# Secrets — NEVER upload
+.streamlit/secrets.toml
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# User/generated data
+uploads/
+data/*.csv
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
